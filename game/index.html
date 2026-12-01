@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>VOID BLOOM — a neon garden arcade shooter</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #05030d;
+    overflow: hidden;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Courier New", ui-monospace, monospace;
+  }
+  #stage {
+    position: relative;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+  }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    background: #0a0618;
+    cursor: crosshair;
+  }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: 6px;
+    text-align: center; color: #6b5a9e; font-size: 11px;
+    letter-spacing: 2px; pointer-events: none; user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">ARROWS / WASD / MOUSE &mdash; MOVE &nbsp;&middot;&nbsp; SPACE / CLICK &mdash; FIRE &nbsp;&middot;&nbsp; X &mdash; NOVA &nbsp;&middot;&nbsp; P &mdash; PAUSE &nbsp;&middot;&nbsp; M &mdash; MUTE</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
